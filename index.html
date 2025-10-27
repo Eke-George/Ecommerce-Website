@@ -1,0 +1,392 @@
+6<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="commerce.css">
+    <title>GEORGE'S MALL</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h1>GeOrGe.cOm</h1>
+        </div>
+
+        <ul class="menu">
+            <li class="out"><a class="active"  href="index.html">Home</a></li>
+            <li class="out"><a href="#l">New Arrivals</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <!-- <li><a href="">Account</a></li> -->
+            <!-- <li><img class = "cart" width="50px" class="cart" src="comm_img/icons8-shopping-cart-100.png" alt=""></li>
+            <li><input class="inpu" value= 0 type="number"></li> -->
+        </ul>
+
+        <div class="cart_menu">
+            <div>
+                <img class = "cart" width="50px" class="cart" src="comm_img/icons8-shopping-cart-100.png" alt="">
+                <input readonly class="inpu" value= 0 type="number">
+            </div>
+            <div class="menu-btn"><img width="30px" src="comm_img/icons8-menu-rounded-50.png" alt=""></div>
+        </div>
+
+    </nav>
+
+
+
+    <div class="my_cart" style="display: none;">
+        <div class="mycart">
+            <div class="txt_cart">CART</div>
+            <div style="margin-bottom: 20px;" class="item">
+                <div style="text-decoration: underline;">PRODUCTS</div>
+                <div style="text-decoration: underline;">PRICE($)</div>
+            </div>
+        </div>
+        <div class="total item">
+            <div>TOTAL</div>
+            <div> $<span class="totall">0</span></div>
+        </div>
+        <div class="check"><a href="checkout.html">CHECKOUT</a></div>
+    </div>
+
+
+
+    <div style="display: none;" class="my_menu">
+        <ul class="hidden_menu" style="margin-top: 30%;">
+            <!-- <div><img width="50px" src="close-button-icon.png" alt=""></div> -->
+            <li ><a  href="index.html">Home</a></li>
+            <li ><a href="#l">New Arrivals</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <!-- <li><a href="">Account</a></li> -->
+            <!-- <li><img class = "cart" width="50px" class="cart" src="comm_img/icons8-shopping-cart-100.png" alt=""></li>
+            <li><input class="inpu" value= 0 type="number"></li> -->
+        </ul>
+    </div>
+
+
+
+    <section class="content">
+        <h1>New Arrivals For All Ages</h1>
+        <p>Get the best of trendy wears available on the global market </p>
+        <a href="#l">SHOP NOW</a>
+    </section>
+    <h1 id="l" class="Heading">Our Latest Products</h1>
+    <section class="sec">
+        <div class="products row">
+            <div class="cards ">
+                <div class="img a"><img width="100%" height="250px" src="/comm_img/pexels-david-bartus-297933.jpg" alt=""></div>
+                <div class="desc">Clothes</div>
+                <div class="title">Mens Shirt</div>
+                <div class="box">
+                    <div class="price">$50</div>
+                    <button onclick="atc1()" class="btn btn1 btn1">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards ">
+                <div class="img b"><img width="100%" height="250px" src="/comm_img/pexels-aphiwat-chuangchoem-350417.jpg" alt=""></div>
+                <div class="desc">Kitchen Utensils</div>
+                <div class="title">Wooden Spoon</div>
+                <div class="box">
+                    <div class="price">$30</div>
+                    <button onclick="atc2()" class="btn btn2">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards ">
+                <div class="img c"><img width="100%" height="250px" src="/comm_img/pexels-ash-376452.jpg" alt=""></div>
+                <div class="desc">Instrument</div>
+                <div class="title">Guitar</div>
+                <div class="box">
+                    <div class="price">$200</div>
+                    <button onclick="atc3()" class="btn btn3">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards ">
+                <div class="img d"><img width="100%" height="250px" src="/comm_img/pexels-dom-j-45982.jpg" alt=""></div>
+                <div class="desc">Clothes</div>
+                <div class="title">Wool Sweater</div>
+                <div class="box">
+                    <div class="price">$70</div>
+                    <button onclick="atc4()" class="btn btn4">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards ">
+                <div class="img e"><img width="100%" height="250px" src="/comm_img/pexels-engin-akyurt-1458867.jpg" alt=""></div>
+                <div class="desc">Jewelry</div>
+                <div class="title">Ruby Necklace</div>
+                <div class="box">
+                    <div class="price">$1000</div>
+                    <button onclick="atc5()" class="btn btn5">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards ">
+                <div class="img f"><img width="100%" height="250px" src="/comm_img/pexels-flat-hito-904350.jpg" alt=""></div>
+                <div class="desc">Bag</div>
+                <div class="title">Women Bag</div>
+                <div class="box">
+                    <div class="price">$80</div>
+                    <button onclick="atc6()" class="btn btn6">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards ">
+                <div class="img g"><img width="100%" height="250px" src="/comm_img/pexels-godisable-jacob-1936848.jpg" alt=""></div>
+                <div class="desc">Bag</div>
+                <div class="title">Women Handbag</div>
+                <div class="box">
+                    <div class="price">$90</div>
+                    <button onclick="atc7()" class="btn btn7">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards ">
+                <div class="img h"><img width="100%" height="250px" src="/comm_img/pexels-josh-sorenson-995301.jpg" alt=""></div>
+                <div class="desc">Instrument</div>
+                <div class="title">Full Drumset</div>
+                <div class="box">
+                    <div class="price">$1500</div>
+                    <button onclick="atc8()" class="btn btn8">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards ">
+                <div class="img i"><img width="100%" height="250px" src="/comm_img/pexels-godisable-jacob-934673.jpg" alt=""></div>
+                <div class="desc">Bag</div>
+                <div class="title">Children Bags</div>
+                <div class="box">
+                    <div class="price">$40</div>
+                    <button onclick="atc9()" class="btn btn9">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards ">
+                <div class="img j"><img width="100%" height="250px" src="/comm_img/pexels-hasan-albari-1229861.jpg" alt=""></div>
+                <div class="desc">Laptop</div>
+                <div class="title">Macbook</div>
+                <div class="box">
+                    <div class="price">$1200</div>
+                    <button onclick="atc10()" class="btn btn10">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards ">
+                <div class="img k"><img width="100%" height="250px" src="/comm_img/pexels-ivan-samkov-8952397.jpg" alt=""></div>
+                <div class="desc">Kitchen Utensils</div>
+                <div class="title">Tea Pots</div>
+                <div class="box">
+                    <div class="price">$85</div>
+                    <button onclick="atc11()" class="btn btn11">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards ">
+                <div class="img l"><img width="100%" height="250px" src="/comm_img/pexels-parag-deshmukh-577769.jpg" alt=""></div>
+                <div class="desc">Headset</div>
+                <div class="title">Bluetooth Headphones</div>
+                <div class="box">
+                    <div class="price">$200</div>
+                    <button onclick="atc12()" class="btn btn12">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="/comm_img/pexels-pixabay-164936.jpg" alt=""></div>
+                <div class="desc">Instrument</div>
+                <div class="title">Saxophone</div>
+                <div class="box">
+                    <div class="price">$300</div>
+                    <button onclick="atc()" class="btn btn13">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="/comm_img/pexels-pixabay-207589.jpg" alt=""></div>
+                <div class="desc">Laptop</div>
+                <div class="title">Macbook</div>
+                <div class="box">
+                    <div class="price">$1370</div>
+                    <button onclick="atc()" class="btn btn14">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="/comm_img/pexels-pixabay-269257.jpg" alt=""></div>
+                <div class="desc">Kitchen Utensils</div>
+                <div class="title">Ceramic Plates</div>
+                <div class="box">
+                    <div class="price">$60</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="/comm_img/pexels-pixabay-40739.jpg" alt=""></div>
+                <div class="desc">Phone</div>
+                <div class="title">2 in 1 combo <br>Apple/Samsung</div>
+                <div class="box">
+                    <div class="price">$1000</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="/comm_img/pexels-terje-sollie-298863.jpg" alt=""></div>
+                <div class="desc">Clothes</div>
+                <div class="title">Mens Shirt/Shoes</div>
+                <div class="box">
+                    <div class="price">$700</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="/comm_img/pexels-terje-sollie-298864.jpg" alt=""></div>
+                <div class="desc">Clothes</div>
+                <div class="title">Mens Shirt/Shoes</div>
+                <div class="box">
+                    <div class="price">$600</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="/comm_img/pexels-tyler-lastovich-699122.jpg" alt=""></div>
+                <div class="desc">Phones</div>
+                <div class="title">Iphone 12</div>
+                <div class="box">
+                    <div class="price">$900</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="/comm_img/pexels-ylanite-koppens-934069.jpg" alt=""></div>
+                <div class="desc">Footwear</div>
+                <div class="title">Mens Shoes</div>
+                <div class="box">
+                    <div class="price">$300</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="/comm_img/pexels-юрий-лаймин-9555099.jpg" alt=""></div>
+                <div class="desc">Phones</div>
+                <div class="title">Iphone 11</div>
+                <div class="box">
+                    <div class="price">$700</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="shoe1.jpg" alt=""></div>
+                <div class="desc">Footwear</div>
+                <div class="title">Men Shoes</div>
+                <div class="box">
+                    <div class="price">$700</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+            
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="shoe3.jpg" alt=""></div>
+                <div class="desc">Footwear</div>
+                <div class="title">Men Shoes</div>
+                <div class="box">
+                    <div class="price">$700</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+            
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="shoe4.jpg" alt=""></div>
+                <div class="desc">Footwear</div>
+                <div class="title">Men Shoes</div>
+                <div class="box">
+                    <div class="price">$700</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+            
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="shoe5.jpg" alt=""></div>
+                <div class="desc">Footwear</div>
+                <div class="title">Men Shoes</div>
+                <div class="box">
+                    <div class="price">$700</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+            
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="shoe1-2.jpg" alt=""></div>
+                <div class="desc">Footwear</div>
+                <div class="title">Men Shoes</div>
+                <div class="box">
+                    <div class="price">$700</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+            
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="electronic2.jpg" alt=""></div>
+                <div class="desc">Phones</div>
+                <div class="title">Iphone 13</div>
+                <div class="box">
+                    <div class="price">$1500</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+            
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="home1.jpg" alt=""></div>
+                <div class="desc">Phones</div>
+                <div class="title"></div>
+                <div class="box">
+                    <div class="price">$700</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+            
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="home3.jpg" alt=""></div>
+                <div class="desc">Phones</div>
+                <div class="title"></div>
+                <div class="box">
+                    <div class="price">$700</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+            
+           
+            </div>
+            <div class="cards">
+                <div class="img"><img width="100%" height="250px" src="home4.jpg" alt=""></div>
+                <div class="desc">Phones</div>
+                <div class="title">Iphone 11</div>
+                <div class="box">
+                    <div class="price">$700</div>
+                    <button onclick="atc()" class="btn btn1">Add To Cart</button>
+                </div>
+            
+           
+            </div>
+        </div>
+    </section>
+    
+
+
+    <script src="commerce.js"></script>
+</body>
+</html>

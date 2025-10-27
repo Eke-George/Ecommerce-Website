@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    padding: 25px;
+    background: url("shoe3.jpg");
+    background-position: center;
+    background-size: cover;
+    /* padding-bottom: 70px; */
+}
+.container form{
+    width: 700px;
+    background: rgba(0, 0, 0, 0.278);
+    background-position: center;
+    background-size: cover;
+    padding: 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.295);
+    border-radius: 8px;
+
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+
+}
+.container form .row .col{
+    flex: 1 1 250px;
+}
+.container form .row .col{
+    font-size: 20px;
+    color: black;
+    padding-bottom: 8px;
+
+}
+.container form .row .col .inputBox{
+    margin: 15px 0;
+    color: rgb(79, 86, 152);
+    font-weight: bold;
+
+    
+}
+.container form .row .col .inputBox span{
+    margin-bottom: 5px;
+    display: block;
+}
+.container form .row .col .inputBox input{
+    width: 100%;
+    border: 1px solid rgb(133, 170, 234);
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    /* border-bottom: 3px solid rgb(133, 170, 234); */
+    box-shadow: 1px 2px 6px rgb(133, 170, 234);
+    outline: none;
+    background: rgba(255, 255, 255, 0.62);
+}
+
+.container form .row .col .flex{
+    display: flex;
+    gap: 15px;
+}
+.container form .row .col .flex .inputBox{
+    margin-top: 5px;
+
+}
+.container form .row .col .inputBox img{
+    height: 34px;
+    margin-top: 5px;
+}
+.submit-btn{
+    background: rgb(133, 170, 234);
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bolder;
+    cursor: pointer;
+}
+h3{
+    color: white;
+    text-align: center;
+}
